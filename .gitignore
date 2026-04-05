@@ -1,0 +1,14 @@
+# Python environment and cache
+venv/
+__pycache__/
+*.pyc
+
+# Local model files (Jenkins will recreate these)
+models/
+*.pkl
+
+# Large Datasets (Optional, but recommended if the file is huge)
+# data/city_day.csv
+
+# macOS specific files
+.DS_Store
